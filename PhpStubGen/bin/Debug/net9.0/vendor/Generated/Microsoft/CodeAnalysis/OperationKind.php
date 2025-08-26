@@ -1,0 +1,130 @@
+<?php
+declare(strict_types=1);
+
+namespace Microsoft\CodeAnalysis;
+
+/**
+ * Stub generated from .NET type Microsoft.CodeAnalysis.OperationKind
+ * NOTE: for IDE autocompletion only. Do NOT include in runtime build.
+ * Public members only. Generics and unsupported signatures are excluded.
+ * All of the kinds of operations, including statements and expressions.
+ */
+class OperationKind
+{
+    public const int None = 0;
+    public const int Invalid = 1;
+    public const int Block = 2;
+    public const int VariableDeclarationGroup = 3;
+    public const int Switch = 4;
+    public const int Loop = 5;
+    public const int Labeled = 6;
+    public const int Branch = 7;
+    public const int Empty = 8;
+    public const int Return = 9;
+    public const int YieldBreak = 10;
+    public const int Lock = 11;
+    public const int Try = 12;
+    public const int Using = 13;
+    public const int YieldReturn = 14;
+    public const int ExpressionStatement = 15;
+    public const int LocalFunction = 16;
+    public const int Stop = 17;
+    public const int End = 18;
+    public const int RaiseEvent = 19;
+    public const int Literal = 20;
+    public const int Conversion = 21;
+    public const int Invocation = 22;
+    public const int ArrayElementReference = 23;
+    public const int LocalReference = 24;
+    public const int ParameterReference = 25;
+    public const int FieldReference = 26;
+    public const int MethodReference = 27;
+    public const int PropertyReference = 28;
+    public const int EventReference = 30;
+    public const int Unary = 31;
+    public const int UnaryOperator = 31;
+    public const int Binary = 32;
+    public const int BinaryOperator = 32;
+    public const int Conditional = 33;
+    public const int Coalesce = 34;
+    public const int AnonymousFunction = 35;
+    public const int ObjectCreation = 36;
+    public const int TypeParameterObjectCreation = 37;
+    public const int ArrayCreation = 38;
+    public const int InstanceReference = 39;
+    public const int IsType = 40;
+    public const int Await = 41;
+    public const int SimpleAssignment = 42;
+    public const int CompoundAssignment = 43;
+    public const int Parenthesized = 44;
+    public const int EventAssignment = 45;
+    public const int ConditionalAccess = 46;
+    public const int ConditionalAccessInstance = 47;
+    public const int InterpolatedString = 48;
+    public const int AnonymousObjectCreation = 49;
+    public const int ObjectOrCollectionInitializer = 50;
+    public const int MemberInitializer = 51;
+    public const int CollectionElementInitializer = 52;
+    public const int NameOf = 53;
+    public const int Tuple = 54;
+    public const int DynamicObjectCreation = 55;
+    public const int DynamicMemberReference = 56;
+    public const int DynamicInvocation = 57;
+    public const int DynamicIndexerAccess = 58;
+    public const int TranslatedQuery = 59;
+    public const int DelegateCreation = 60;
+    public const int DefaultValue = 61;
+    public const int TypeOf = 62;
+    public const int SizeOf = 63;
+    public const int AddressOf = 64;
+    public const int IsPattern = 65;
+    public const int Increment = 66;
+    public const int Throw = 67;
+    public const int Decrement = 68;
+    public const int DeconstructionAssignment = 69;
+    public const int DeclarationExpression = 70;
+    public const int OmittedArgument = 71;
+    public const int FieldInitializer = 72;
+    public const int VariableInitializer = 73;
+    public const int PropertyInitializer = 74;
+    public const int ParameterInitializer = 75;
+    public const int ArrayInitializer = 76;
+    public const int VariableDeclarator = 77;
+    public const int VariableDeclaration = 78;
+    public const int Argument = 79;
+    public const int CatchClause = 80;
+    public const int SwitchCase = 81;
+    public const int CaseClause = 82;
+    public const int InterpolatedStringText = 83;
+    public const int Interpolation = 84;
+    public const int ConstantPattern = 85;
+    public const int DeclarationPattern = 86;
+    public const int TupleBinary = 87;
+    public const int TupleBinaryOperator = 87;
+    public const int MethodBody = 88;
+    public const int MethodBodyOperation = 88;
+    public const int ConstructorBody = 89;
+    public const int ConstructorBodyOperation = 89;
+    public const int Discard = 90;
+    public const int FlowCapture = 91;
+    public const int FlowCaptureReference = 92;
+    public const int IsNull = 93;
+    public const int CaughtException = 94;
+    public const int StaticLocalInitializationSemaphore = 95;
+    public const int FlowAnonymousFunction = 96;
+    public const int CoalesceAssignment = 97;
+    public const int Range = 99;
+    public const int ReDim = 101;
+    public const int ReDimClause = 102;
+    public const int RecursivePattern = 103;
+    public const int DiscardPattern = 104;
+    public const int SwitchExpression = 105;
+    public const int SwitchExpressionArm = 106;
+    public const int PropertySubpattern = 107;
+    public const int UsingDeclaration = 108;
+    public const int NegatedPattern = 109;
+    public const int BinaryPattern = 110;
+    public const int TypePattern = 111;
+    public const int RelationalPattern = 112;
+    public const int With = 113;
+}

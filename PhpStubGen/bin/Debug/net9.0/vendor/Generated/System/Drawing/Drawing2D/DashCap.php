@@ -1,0 +1,16 @@
+<?php
+declare(strict_types=1);
+
+namespace System\Drawing\Drawing2D;
+
+/**
+ * Stub generated from .NET type System.Drawing.Drawing2D.DashCap
+ * NOTE: for IDE autocompletion only. Do NOT include in runtime build.
+ * Public members only. Generics and unsupported signatures are excluded.
+ */
+class DashCap
+{
+    public const int Flat = 0;
+    public const int Round = 2;
+    public const int Triangle = 3;
+}

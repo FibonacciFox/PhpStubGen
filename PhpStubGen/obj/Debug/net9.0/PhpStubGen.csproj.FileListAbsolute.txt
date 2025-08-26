@@ -1,0 +1,17 @@
+C:\Users\FibonacciFox\Desktop\PhpStubGen\PhpStubGen\bin\Debug\net9.0\PhpStubGen.exe
+C:\Users\FibonacciFox\Desktop\PhpStubGen\PhpStubGen\bin\Debug\net9.0\PhpStubGen.deps.json
+C:\Users\FibonacciFox\Desktop\PhpStubGen\PhpStubGen\bin\Debug\net9.0\PhpStubGen.runtimeconfig.json
+C:\Users\FibonacciFox\Desktop\PhpStubGen\PhpStubGen\bin\Debug\net9.0\PhpStubGen.dll
+C:\Users\FibonacciFox\Desktop\PhpStubGen\PhpStubGen\bin\Debug\net9.0\PhpStubGen.pdb
+C:\Users\FibonacciFox\Desktop\PhpStubGen\PhpStubGen\bin\Debug\net9.0\Newtonsoft.Json.dll
+C:\Users\FibonacciFox\Desktop\PhpStubGen\PhpStubGen\obj\Debug\net9.0\PhpStubGen.csproj.AssemblyReference.cache
+C:\Users\FibonacciFox\Desktop\PhpStubGen\PhpStubGen\obj\Debug\net9.0\PhpStubGen.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\FibonacciFox\Desktop\PhpStubGen\PhpStubGen\obj\Debug\net9.0\PhpStubGen.AssemblyInfoInputs.cache
+C:\Users\FibonacciFox\Desktop\PhpStubGen\PhpStubGen\obj\Debug\net9.0\PhpStubGen.AssemblyInfo.cs
+C:\Users\FibonacciFox\Desktop\PhpStubGen\PhpStubGen\obj\Debug\net9.0\PhpStubGen.csproj.CoreCompileInputs.cache
+C:\Users\FibonacciFox\Desktop\PhpStubGen\PhpStubGen\obj\Debug\net9.0\PhpStubGen.csproj.Up2Date
+C:\Users\FibonacciFox\Desktop\PhpStubGen\PhpStubGen\obj\Debug\net9.0\PhpStubGen.dll
+C:\Users\FibonacciFox\Desktop\PhpStubGen\PhpStubGen\obj\Debug\net9.0\refint\PhpStubGen.dll
+C:\Users\FibonacciFox\Desktop\PhpStubGen\PhpStubGen\obj\Debug\net9.0\PhpStubGen.pdb
+C:\Users\FibonacciFox\Desktop\PhpStubGen\PhpStubGen\obj\Debug\net9.0\PhpStubGen.genruntimeconfig.cache
+C:\Users\FibonacciFox\Desktop\PhpStubGen\PhpStubGen\obj\Debug\net9.0\ref\PhpStubGen.dll

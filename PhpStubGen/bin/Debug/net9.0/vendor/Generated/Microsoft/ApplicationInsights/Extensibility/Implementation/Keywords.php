@@ -1,0 +1,14 @@
+<?php
+declare(strict_types=1);
+
+namespace Microsoft\ApplicationInsights\Extensibility\Implementation;
+
+/**
+ * Stub generated from .NET type Microsoft.ApplicationInsights.Extensibility.Implementation.RichPayloadEventSource.Keywords
+ * NOTE: for IDE autocompletion only. Do NOT include in runtime build.
+ * Public members only. Generics and unsupported signatures are excluded.
+ * Keywords for the RichPayloadEventSource.
+ */
+class Keywords
+{
+}
